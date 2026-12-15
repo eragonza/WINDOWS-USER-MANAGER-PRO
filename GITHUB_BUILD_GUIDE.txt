@@ -1,0 +1,22 @@
+COMPILAR EL EXE EN GITHUB ACTIONS (sin instalar Python en tu PC)
+
+1. Iniciá sesión en GitHub y creá un repositorio nuevo llamado WINDOWS-USER-MANAGER-PRO.
+   Puede ser privado. No subas claves, contraseñas ni datos personales.
+2. Descomprimí este paquete en tu PC.
+3. En el repositorio, elegí Add file > Upload files y subí TODO el contenido
+   de la carpeta del proyecto, incluida la carpeta oculta .github/workflows.
+   Asegurate de que src/main.py quede en la raíz del repo dentro de src/.
+4. Confirmá con Commit changes.
+5. Abrí la pestaña Actions del repositorio.
+6. Entrá en "Build Windows portable EXE" y esperá que el trabajo termine en verde.
+7. Abrí la ejecución completada, bajá el artifact
+   WINDOWS_USER_MANAGER_PRO-portable-windows y descomprimilo.
+8. Dentro vas a encontrar WINDOWS_USER_MANAGER_PRO.exe. Copialo al pendrive.
+
+El ejecutable se compila en un runner Windows de GitHub. En las PCs de destino
+no hace falta Python ni PyInstaller. Deben ser Windows compatibles y pedirán UAC.
+
+NOTA: el artifact de Actions se conserva 30 días. Guardá una copia del EXE.
+El EXE no está firmado digitalmente; SmartScreen/antivirus pueden mostrar avisos.
+Probalo primero en una PC de confianza. Esta herramienta administra cuentas
+locales y restablece contraseñas; no recupera contraseñas anteriores.
